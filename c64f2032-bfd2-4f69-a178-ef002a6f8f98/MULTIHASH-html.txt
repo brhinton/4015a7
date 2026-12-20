@@ -1,0 +1,2 @@
+SHA3-512 (index.md) = 7a6da2fa9120b2986cd9020bcadcf5718b09c354613219ee2290cedc2c562f28d8b1c949ab71e9b982ee40ac06a7fc45a55fe12fb750c5a3aeb45f4cd5cc79b2
+BLAKE3 (index.md) = fb51e1c3bace47fa95cfc6fb63d7a950c58ddee9fddc02b2bd48c41812defebd
