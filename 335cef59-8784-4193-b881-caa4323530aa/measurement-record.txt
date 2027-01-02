@@ -1,0 +1,8 @@
+SPECTRAL · MEASUREMENT RECORD
+
+78f59057-f3e7-4e6c-9f16-02b85c7fdd22
+  Spectral range       400–1000 nm
+  Colour fidelity      0.14
+  Visible match        1.27
+  Near infrared match  1.59
+  Measured             20 December 2026 · 011E-00F7-E14A-8960

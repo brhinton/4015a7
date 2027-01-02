@@ -1,0 +1,2 @@
+SHA3-512 (measurement-record.txt) = 75747157714ca6cb86a9e086f319e8983172fab454a0fdefa71130b65a4dd48140a611f52ca8233cb415be44b86b3c8e77b04e6fe958d2c4bc444632d2baaf52
+BLAKE3 (measurement-record.txt) = 13b929a602fbdecc6bd91ae4ef05e30a02737c0da831fd082cded6ff03e887ae
